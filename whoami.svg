@@ -20,6 +20,6 @@
   <text x="28" y="230" font-size="16"><tspan fill="#79C0FF" font-weight="500">AI / ML</tspan><tspan x="200" fill="#FFFFFF">FAISS  ·  sentence-transformers  ·  Ollama</tspan></text>
   <text x="28" y="260" font-size="16"><tspan fill="#79C0FF" font-weight="500">Security</tspan><tspan x="200" fill="#FFFFFF">Wazuh  ·  OSSEC  ·  Semgrep  ·  Sigma</tspan></text>
   <text x="28" y="290" font-size="16"><tspan fill="#79C0FF" font-weight="500">Certs</tspan><tspan x="200" fill="#FFFFFF">Mendix RD  ·  OCI Foundations  ·  CUDA (NVIDIA)</tspan></text>
-  <text x="28" y="320" font-size="16"><tspan fill="#79C0FF" font-weight="500">Currently</tspan><tspan x="200" fill="#56D364">CloudRAG — hybrid multi-cloud RAG (thesis)</tspan></text>
+  <text x="28" y="320" font-size="16"><tspan fill="#79C0FF" font-weight="500">Currently</tspan><tspan x="200" fill="#56D364">CloudRAG, hybrid multi-cloud RAG (thesis)</tspan></text>
   <text x="28" y="350" font-size="16"><tspan fill="#79C0FF" font-weight="500">Spoken</tspan><tspan x="200" fill="#FFFFFF">Español (native)  ·  English (B2)</tspan></text>
 </svg>
