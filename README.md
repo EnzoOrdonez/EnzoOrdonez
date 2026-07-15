@@ -20,7 +20,7 @@
 </a>
 
 <p>
-  <a href="https://www.linkedin.com/in/enzo-ordonez-flores"><img src="https://img.shields.io/badge/LinkedIn-enzo--ordonez--flores-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=30363D" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/enzo-ordo%C3%B1ez-flores/"><img src="https://img.shields.io/badge/LinkedIn-enzo--ordonez--flores-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=30363D" alt="LinkedIn" /></a>
   <a href="mailto:enzoordonezf@gmail.com"><img src="https://img.shields.io/badge/Email-escr%C3%ADbeme-EA4335?style=flat&logo=gmail&logoColor=white&labelColor=30363D" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=EnzoOrdonez&label=Profile+views&color=0A66C2&style=flat&labelColor=30363D" alt="Profile views" />
 </p>
@@ -136,7 +136,7 @@ SIEM and SOAR guarding a Minecraft server that's open to the internet. A custom 
 
 🇬🇧 Open to opportunities in Cloud, AI/ML and Security Engineering. &nbsp;·&nbsp; 🇪🇸 Disponible para oportunidades en Cloud, IA/ML y seguridad.
 
-<a href="https://www.linkedin.com/in/enzo-ordonez-flores"><img src="https://img.shields.io/badge/LinkedIn-enzo--ordonez--flores-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=30363D" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/enzo-ordo%C3%B1ez-flores/"><img src="https://img.shields.io/badge/LinkedIn-enzo--ordonez--flores-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=30363D" alt="LinkedIn" /></a>
 <a href="mailto:enzoordonezf@gmail.com"><img src="https://img.shields.io/badge/Email-escr%C3%ADbeme-EA4335?style=flat&logo=gmail&logoColor=white&labelColor=30363D" alt="Email" /></a>
 <a href="https://github.com/EnzoOrdonez"><img src="https://img.shields.io/badge/GitHub-EnzoOrdonez-181717?style=flat&logo=github&logoColor=white&labelColor=30363D" alt="GitHub" /></a>
 
